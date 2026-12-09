@@ -11,7 +11,7 @@ export const botConfig = {
   // - "invisible" = appears offline
   presence: {
     // Current online state shown on Discord.
-    status: "red do-not-disturb",
+    status: "yellow moon",
 
     // Activity lines shown under the bot name.
     // `type` number mapping from Discord:
@@ -93,8 +93,8 @@ export const botConfig = {
   embeds: {
     colors: {
       // Main brand colors.
-      primary: "#ebebeb",
-      secondary: "#ebebeb",
+      primary: "#f7f7f7",
+      secondary: "#f7f7f7",
 
       // Standard status colors for success/error/warning/info messages.
       success: "#57F287",
